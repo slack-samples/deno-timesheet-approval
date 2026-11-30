@@ -10,7 +10,7 @@ import GoogleProvider from "./external_auth/google_provider.ts";
 export default Manifest({
   name: "Timesheet Approval",
   description: "A form for collecting hours worked",
-  icon: "assets/default_new_app_icon.png",
+  icon: "assets/icon.png",
   workflows: [CollectHoursWorkflow],
   externalAuthProviders: [GoogleProvider],
   outgoingDomains: ["sheets.googleapis.com"],
